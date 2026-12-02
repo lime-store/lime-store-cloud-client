@@ -98,7 +98,7 @@ function setupAutoUpdater () {
       cancelId: 1,
       noLink: true
     })
-    if (response === 0) autoUpdater.quitAndInstall(false, true)
+    if (response === 0) autoUpdater.quitAndInstall(true, true)
   })
 
   autoUpdater.on('error', (error) => {
@@ -157,7 +157,7 @@ async function checkForUpdatesManually () {
       cancelId: 1,
       noLink: true
     })
-    if (response === 0) autoUpdater.quitAndInstall(false, true)
+    if (response === 0) autoUpdater.quitAndInstall(true, true)
     return
   }
 

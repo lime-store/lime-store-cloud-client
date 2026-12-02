@@ -1,6 +1,6 @@
 {
   "name": "lime-store-cloud-client",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "private": true,
   "description": "LimeStore desktop client",
   "author": "LimeStore <dev@limestore.az>",
