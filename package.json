@@ -1,9 +1,9 @@
 {
   "name": "lime-store-cloud-client",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "LimeStore desktop client",
-  "author": "LimeStore <dev@lime-store.top>",
+  "author": "LimeStore <dev@limestore.az>",
   "main": "src/main.js",
   "scripts": {
     "start": "electron .",
@@ -21,6 +21,6 @@
     "electron": "^45.1.0",
     "electron-builder": "^26.18.0"
   },
-  "homepage": "https://lime-store.top",
+  "homepage": "https://limestore.az",
   "desktopName": "lime-store.desktop"
 }

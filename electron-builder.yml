@@ -1,3 +1,7 @@
+# ВАЖНО: appId и productName менять нельзя — по ним Windows находит уже
+# установленную копию и обновляет её поверх, а не ставит вторым приложением.
+# appId завязан на старый домен намеренно: от него посчитан GUID в реестре.
+# При смене домена здесь ничего не трогаем.
 appId: top.lime-store.client
 productName: LimeStore
 directories:
@@ -19,8 +23,11 @@ linux:
   executableName: lime-store
   syncDesktopName: true
   synopsis: LimeStore desktop client
-  maintainer: LimeStore <dev@lime-store.top>
+  maintainer: LimeStore <dev@limestore.az>
 nsis:
+  # GUID текущей установки (UUID v5 от appId top.lime-store.client).
+  # Зафиксирован явно, чтобы обновления всегда попадали в ту же запись реестра.
+  guid: e80ed513-49d6-59b2-8aca-001baaa69ad0
   oneClick: false
   perMachine: false
   allowElevation: false

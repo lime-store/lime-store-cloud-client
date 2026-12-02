@@ -1,4 +1,4 @@
-const DEFAULT_URL = 'https://lime-store.top'
+const DEFAULT_URL = 'https://limestore.az'
 
 /** Стартовый адрес: `--url=<адрес>` для теста, иначе прод. */
 function parseStartUrl (argv) {
@@ -10,7 +10,7 @@ function parseStartUrl (argv) {
   }
 }
 
-/** Свой домен и его поддомены (lime-store.top, ehmed.lime-store.top), только http(s). */
+/** Свой домен и его поддомены (limestore.az, ehmed.limestore.az), только http(s). */
 function isAllowedUrl (rawUrl, startUrl) {
   let url
   try {

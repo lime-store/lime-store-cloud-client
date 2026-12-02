@@ -17,13 +17,13 @@ test('start url falls back on garbage', () => {
 })
 
 test('own host and subdomains are allowed', () => {
-  assert.equal(isAllowedUrl('https://lime-store.top/login', prod), true)
-  assert.equal(isAllowedUrl('https://ehmed.lime-store.top/', prod), true)
+  assert.equal(isAllowedUrl('https://limestore.az/login', prod), true)
+  assert.equal(isAllowedUrl('https://ehmed.limestore.az/', prod), true)
 })
 
 test('lookalikes and foreign hosts are rejected', () => {
-  assert.equal(isAllowedUrl('https://evil-lime-store.top/', prod), false)
-  assert.equal(isAllowedUrl('https://lime-store.top.evil.com/', prod), false)
+  assert.equal(isAllowedUrl('https://evil-limestore.az/', prod), false)
+  assert.equal(isAllowedUrl('https://limestore.az.evil.com/', prod), false)
   assert.equal(isAllowedUrl('https://google.com/', prod), false)
 })
 
