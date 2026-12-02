@@ -33,7 +33,10 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: LimeStore-Windows
-          path: dist/*.exe
+          path: |
+            dist/*.exe
+            dist/latest.yml
+            dist/*.blockmap
           if-no-files-found: error
 
       - name: Publish release
@@ -44,4 +47,4 @@ jobs:
         run: |
           tag="${GITHUB_REF_NAME}"
           gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "LimeStore $tag" --notes "Windows installer"
-          gh release upload "$tag" dist/*.exe --clobber
+          gh release upload "$tag" dist/*.exe dist/latest.yml dist/*.blockmap --clobber
